@@ -1,0 +1,15 @@
+import { Route,Routes,BrowserRouter } from "react-router";
+import Inicio from "./pages/inicio";
+import Multiplicar from './pages/multiplicar'
+
+
+export default function Navegacao(){
+    return(
+    <BrowserRouter>
+    <Routes>
+        <Route path="/" element={<Inicio/>}/>
+        <Route path="/multiplicar" element={<Multiplicar/>}/>
+    </Routes>
+    </BrowserRouter>
+    )
+}
